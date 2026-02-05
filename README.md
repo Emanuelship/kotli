@@ -27,9 +27,7 @@ fun main() {
 # exercicio 2
 fun main() {
 
-    // ===============================
-    // a) Cálculo da área do terreno
-    // ===============================
+
     print("Informe a área do terreno em m²: ")
     val area = readLine()!!.toDouble()
 
@@ -40,16 +38,12 @@ fun main() {
 
     println("Área do terreno: $area m²")
 
-    // ===============================
-    // b) Profissionais necessários
-    // ===============================
+
     val metrosDeObra = 1                      // A partir de 10 m²
     val serventes = (area / 10).toInt() * 2   // 2 serventes a cada 10 m²
     val engenheiros = Math.ceil(area / 100).toInt() // 1 engenheiro a cada 100 m²
 
-    // ===============================
-    // c) Valor da obra (sem mão de obra)
-    // ===============================
+
     val valorBase = (area / 10) * 4500
 
     print("Quantidade de quartos sem suíte: ")
@@ -81,24 +75,17 @@ fun main() {
         valorAreaServico +
         valorPiscina
 
-    // ===============================
-    // d) Custo da mão de obra
-    // ===============================
+
     val custoMaoDeObra =
         (metrosDeObra * 3500) +
         (serventes * 1900) +
         (engenheiros * 11000)
 
-    // ===============================
-    // e) Totais e lucro
-    // ===============================
+
     val totalComMaoDeObra = totalSemMaoDeObra + custoMaoDeObra
     val lucro = totalComMaoDeObra * 0.25
     val valorFinal = totalComMaoDeObra + lucro
 
-    // ===============================
-    // RELATÓRIO FINAL
-    // ===============================
     println("\n=== RELATÓRIO DA OBRA ===")
 
     println("Subtotal por item:")
